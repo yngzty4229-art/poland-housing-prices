@@ -2,31 +2,31 @@
 
 What apartments **really sell for** in Poland's largest cities: the median price per m² from notarial deeds in the official Real Estate Price Register (*Rejestr Cen Nieruchomości*, RCN), compared with developers' asking prices from the price lists they must publish daily on dane.gov.pl. An automated pipeline refreshes this repository every week.
 
-In December 2026, the median apartment sold in **Warsaw** went for **16,273 PLN per m²**, in **Czestochowa** for **6,982 PLN** – according to notarial deeds, not listings.
+In January 2027, the median apartment sold in **Warsaw** went for **16,273 PLN per m²**, in **Czestochowa** for **6,903 PLN** – according to notarial deeds, not listings.
 
 ![Map: median apartment price per m² in notarial deeds](maps/prices.png)
 
-## Latest numbers (2026-12-27)
+## Latest numbers (2027-01-02)
 
 | City | Median deed price (PLN/m²) | Year on year | New-build deeds | Resale deeds | Developers' asking price | Asking vs new-build deeds | Deeds up to |
 |---|---:|---:|---:|---:|---:|---:|---|
-| Warsaw | 16,273 | +6.2% | 16,096 | 16,502 | 17,250 | +7.2% | August 2026 |
-| Krakow | 15,039 | +3.7% | 15,143 | 14,906 | 15,876 | +4.8% | November 2026 |
-| Wroclaw | 12,818 | +2.1% | 12,955 | 12,660 | 15,300 | +18.1% | September 2026 |
-| Gdansk | 12,620 | +6.4% | 11,927 | 13,111 | 14,261 | +19.6% | January 2026 |
-| Gdynia | 11,936 | +2.7% | 12,362 | 11,693 | 13,300 | +7.6% | June 2026 |
-| Poznan | 11,740 | +5.2% | 12,110 | 11,461 | 13,493 | +11.4% | October 2026 |
-| Szczecin | 10,486 | +5.6% | 11,173 | 9,749 | 12,300 | +10.1% | November 2026 |
-| Lublin | 10,154 | +0.8% | 8,849 | 10,159 | 11,587 | – | October 2026 |
-| Kielce | 10,054 | +9.8% | 11,122 | 8,718 | 11,200 | +0.7% | November 2026 |
-| Bialystok | 9,968 | +5.1% | 10,137 | 9,792 | 11,301 | +11.5% | October 2026 |
-| Katowice | 9,940 | +0.4% | 11,141 | 8,191 | 13,000 | +16.7% | November 2026 |
-| Torun | 9,789 | +7.4% | 10,244 | 9,172 | 12,525 | +22.3% | November 2026 |
-| Rzeszow | 9,547 | – | 9,287 | 10,761 | 11,100 | +19.5% | November 2026 |
-| Olsztyn | 9,347 | +8.1% | 9,588 | 9,116 | 11,100 | +15.8% | August 2026 |
-| Lodz | 9,260 | – | 10,085 | 7,804 | 11,650 | +15.5% | October 2026 |
-| Bydgoszcz | 9,002 | +7.3% | 9,831 | 8,234 | 10,990 | +11.8% | October 2026 |
-| Czestochowa | 6,982 | −2.2% | 8,398 | 6,066 | 8,300 | −1.2% | November 2026 |
+| Warsaw | 16,273 | +6.2% | 16,096 | 16,504 | 17,250 | +7.2% | August 2026 |
+| Krakow | 15,066 | +3.6% | 15,201 | 14,894 | 15,887 | +4.5% | December 2026 |
+| Wroclaw | 12,820 | +2.5% | 12,956 | 12,661 | 15,400 | +18.9% | September 2026 |
+| Gdansk | 12,621 | +6.3% | 11,911 | 13,119 | 14,260 | +19.7% | January 2026 |
+| Gdynia | 11,956 | +2.8% | 12,363 | 11,707 | 13,300 | +7.6% | June 2026 |
+| Poznan | 11,725 | +4.6% | 11,982 | 11,498 | 13,428 | +12.1% | November 2026 |
+| Szczecin | 10,427 | +5.0% | 11,112 | 9,747 | 12,300 | +10.7% | November 2026 |
+| Lublin | 10,191 | +1.4% | 8,849 | 10,191 | 11,388 | – | November 2026 |
+| Kielce | 10,055 | +9.8% | 11,109 | 8,726 | 11,200 | +0.8% | November 2026 |
+| Bialystok | 10,008 | +4.8% | 10,179 | 9,821 | 11,302 | +11.0% | November 2026 |
+| Katowice | 9,927 | +0.6% | 11,165 | 8,174 | 12,776 | +14.4% | November 2026 |
+| Rzeszow | 9,921 | +0.8% | 9,577 | 10,366 | 11,100 | +15.9% | December 2026 |
+| Torun | 9,789 | +7.4% | 10,244 | 9,172 | 12,300 | +20.1% | November 2026 |
+| Olsztyn | 9,349 | +8.1% | 9,575 | 9,129 | 11,100 | +15.9% | August 2026 |
+| Lodz | 9,233 | – | 10,060 | 7,800 | 11,489 | +14.2% | November 2026 |
+| Bydgoszcz | 8,846 | +7.4% | 9,934 | 8,117 | 10,900 | +9.7% | October 2026 |
+| Czestochowa | 6,903 | −3.9% | 8,267 | 6,117 | 8,300 | +0.4% | December 2026 |
 
 ![Map: developers' asking prices vs new-build deeds](maps/gap.png)
 
